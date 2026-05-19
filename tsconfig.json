@@ -1,0 +1,49 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "declaration": false,
+    "noImplicitAny": false,
+    "removeComments": true,
+    "noLib": false,
+    "allowSyntheticDefaultImports": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "target": "ES2017",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": ".",
+    "incremental": true,
+    "strictNullChecks": true,
+    "paths": {
+        "@common/*": ["./src/common/*"],
+        "@constants/*": ["./src/constants/*"],
+        "@constants": ["./src/constants/index.ts"],
+        "@database/*": ["./src/database/*"],
+        "@decorators": ["./src/decorators/index.ts"],
+        "@entity-subscribers/*": ["./src/entity-subscribers/*"],
+        "@exceptions/*": ["./src/exceptions/*"],
+        "@filters/*": ["./src/filters/*"],
+        "@guards/*": ["./src/guards/*"],
+        "@i18n/*": ["./src/i18n/*"],
+        "@interceptors/*": ["./src/interceptors/*"],
+        "@interfaces": ["./src/interfaces/index.ts"],
+        "@middlewares": ["./src/middlewares/index.ts"],
+        "@providers": ["./src/providers/index.ts"],
+        "@shared/*": ["./src/shared/*"],
+        "@validators/*": ["./src/validators/*"],
+        "@user/*": ["./src/modules/user/*"],
+        "@auth/*": ["./src/modules/auth/*"],
+        "@card/*": ["./src/modules/card/*"]
+    }
+  },
+  "include": [
+    "src/**/*",
+    "test/**/*",
+    "ormconfig.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

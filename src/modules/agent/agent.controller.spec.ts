@@ -1,0 +1,20 @@
+import type { TestingModule } from '@nestjs/testing';
+import { Test } from '@nestjs/testing';
+
+import { AgentController } from './agent.controller';
+
+describe('AgentController', () => {
+  let controller: AgentController;
+
+  beforeEach(async () => {
+    const module: TestingModule = await Test.createTestingModule({
+      controllers: [AgentController],
+    }).compile();
+
+    controller = module.get<AgentController>(AgentController);
+  });
+
+  it('should be defined', () => {
+    expect(controller).toBeDefined();
+  });
+});

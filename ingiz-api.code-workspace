@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+    ],
+    "settings": {
+      "peacock.color": "#007fff",
+        "editor.tabSize": 2
+    }
+}
