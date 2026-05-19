@@ -57,7 +57,7 @@
     "class-validator": "^0.13.1",
     "compression": "^1.7.4",
     "express": "^4.17.1",
-    "express-rate-limit": "^5.3.0",
+    "express-rate-limit": "^8.5.2",
     "file-type": "^16.5.3",
     "helmet": "^4.6.0",
     "jsonwebtoken": "^8.5.1",
